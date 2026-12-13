@@ -10,15 +10,17 @@ Tarifleriniz, puanlarınız, notlarınız, demleme ayarlarınız ve uygulama ter
 
 Dışa aktarma işlemi bir JSON dosyası oluşturur ve sistem paylaşım menüsünü açar. Alıcıyı veya dosyanın kaydedileceği yeri siz seçersiniz. İçe aktarma işlemi yalnızca seçtiğiniz dosyayı okur.
 
-## Reklam, takip ve internet kullanımı yok
+## Reklamlar ve gizlilik seçenekleri
 
-Uygulamanın bu sürümü reklam göstermez, uygulama içi satın alım sunmaz ve hiçbir ağ bağlantısı kurmaz. Analiz, reklam veya takip kodu içermez. Kişisel verilerinizi toplamayız, almayız, satmayız veya paylaşmayız.
+Ücretsiz mobil uygulama, demleme listesinde Google AdMob üzerinden banner reklam gösterebilir. Google ve reklam iş ortakları, reklam sunmak ve ölçmek, hizmeti işletmek ve dolandırıcılığı önlemek için IP adresinizi (yaklaşık konumunuzu gösterebilir), cihaz veya uygulama tanımlayıcılarını, reklam ve uygulama etkileşimlerini ve tanılama bilgilerini alabilir. Uygulama kişiselleştirilmemiş reklam ister. Gerektiğinde Google User Messaging Platform bir gizlilik bildirimi gösterir. Gizlilik seçeneklerinizi Ayarlar’daki **Reklam Gizliliği Seçenekleri** üzerinden yönetebilirsiniz. Uygulama, iOS’ta takip izni istemez. Google verileri [reklam gizliliği bilgileri](https://policies.google.com/technologies/ads?hl=tr) ve [iş ortağı veri politikası](https://policies.google.com/technologies/partner-sites?hl=tr) kapsamında işler.
 
-Gelecekteki bir sürüm reklam veya satın alım eklerse, o sürüm yayımlanmadan önce bu politikayı ve mağazadaki gizlilik bilgilerini güncelleriz.
+## Satın alımlar
+
+İsteğe bağlı, tek seferlik **Reklamları Kaldır** satın alımı reklamları devre dışı bırakır. Ödemeyi işleyen ve satın alma kaydını kendi gizlilik politikasına göre yöneten taraf Apple veya Google’dır. Uygulama, özelliği etkinleştirmek ve geri yüklemek için mağazadan satın alma durumunu okur. Ödeme kartı bilgilerinizi almayız. Satın alımı geri yüklemek için aynı mağaza hesabıyla ve aynı platformda Ayarlar’dan **Satın Alımları Geri Yükle** seçeneğini kullanın.
 
 ## Çocuklar ve gizlilik hakları
 
-Coffee Brew Tracker genel kitleye yöneliktir ve özel olarak çocukları hedeflemez. Demleme kayıtlarınız cihazınızda kaldığı için kontrol sizdedir: Demlemeleri uygulamada düzenleyebilir veya silebilir, dışa aktardığınız yedek dosyalarını kaydettiğiniz yerden silebilirsiniz. Gizlilikle ilgili sorularınız için bize yazabilirsiniz.
+Coffee Brew Tracker genel kitleye yöneliktir ve özel olarak çocukları hedeflemez. Verilerin işlenmesiyle ilgili sorularınız veya geçerli gizlilik haklarınızı kullanmak için bizimle iletişime geçebilirsiniz. Demleme kayıtlarınızı cihazınızdan ve dışa aktardığınız yedeklerden silebilirsiniz. Reklam ve mağaza verilerini ilgili hizmet sağlayıcıları yönetir. Tercihlerinizi **Reklam Gizliliği Seçenekleri** (varsa) veya cihaz ve mağaza gizlilik ayarları üzerinden yönetebilirsiniz.
 
 ## İletişim
 

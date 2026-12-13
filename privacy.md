@@ -10,15 +10,17 @@ Recipes, ratings, notes, setups, and app settings are stored on your device. We 
 
 Export creates a JSON file and opens the system share sheet. You choose the recipient or storage location. Import reads the file you select.
 
-## No ads, tracking or network use
+## Advertising and privacy choices
 
-This version of the app shows no ads, offers no in-app purchases, and makes no network connections. It contains no analytics, advertising, or tracking code. We do not collect, receive, sell, or share personal data.
+The free mobile app can show a banner from Google AdMob on the brew list. Google and its advertising partners may receive your IP address (which can indicate approximate location), device or app identifiers, ad and app interactions, and diagnostic information to deliver and measure ads, operate the service, and prevent fraud. The app requests non-personalized ads. Where required, Google’s User Messaging Platform presents a privacy message and Settings offers **Ad Privacy Choices**. The app does not request iOS tracking permission. Google processes data according to its [advertising privacy information](https://policies.google.com/technologies/ads) and [partner data policy](https://policies.google.com/technologies/partner-sites).
 
-If a future version adds ads or purchases, we will update this policy and the store privacy details before that version is released.
+## Purchases
+
+An optional one-time **Remove Ads** purchase disables banners. Apple or Google processes the payment and manages the purchase record under its own privacy policy. The app reads the purchase status from the store to apply and restore the upgrade. We do not receive payment card details. Use **Restore Purchases** in Settings with the same store account and platform.
 
 ## Children and privacy rights
 
-Coffee Brew Tracker is intended for a general audience and is not directed at children. Because your brew records stay on your device, you control them: edit or delete brews in the app, and delete exported backup files wherever you saved them. Contact us with any privacy questions.
+Coffee Brew Tracker is intended for a general audience and is not directed at children. Contact us to ask about data handling or exercise applicable privacy rights. Your brew records can be removed from your device and exported backups. Advertising and store data is handled by the respective providers. Use **Ad Privacy Choices**, where available, or your device and store privacy settings to manage those choices.
 
 ## Contact
 
