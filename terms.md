@@ -18,9 +18,9 @@ You may not reverse-engineer, resell, or redistribute the app except as permitte
 
 All data you enter is stored locally on your device (see the [Privacy Policy](privacy.html)). You are responsible for keeping backups with the built-in **Export** feature. We cannot recover data lost through uninstalling the app, resetting or losing your device, or OS storage cleanup.
 
-## Advertising and purchases
+## Advertising
 
-The free mobile app can show ads. You can remove banners through a one-time in-app purchase. Your platform’s store shows the price before you confirm, processes the payment, and handles refunds under its terms and applicable law. Restore the purchase from Settings using the original store account on the same platform.
+The app is free and can show a banner ad on the brew list. This version offers no in-app purchases. If a later version adds one, these terms will be updated first.
 
 ## 4. Disclaimer of Warranties
 

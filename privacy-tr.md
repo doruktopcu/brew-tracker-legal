@@ -16,7 +16,7 @@ Dışa aktarma işlemi bir JSON dosyası oluşturur ve sistem paylaşım menüs�
 
 ## Satın alımlar
 
-İsteğe bağlı, tek seferlik **Reklamları Kaldır** satın alımı reklamları devre dışı bırakır. Ödemeyi işleyen ve satın alma kaydını kendi gizlilik politikasına göre yöneten taraf Apple veya Google’dır. Uygulama, özelliği etkinleştirmek ve geri yüklemek için mağazadan satın alma durumunu okur. Ödeme kartı bilgilerinizi almayız. Satın alımı geri yüklemek için aynı mağaza hesabıyla ve aynı platformda Ayarlar’dan **Satın Alımları Geri Yükle** seçeneğini kullanın.
+Bu sürüm uygulama içi satın alım sunmaz. Sonraki bir sürüm satın alım eklerse önce bu politikayı güncelleriz.
 
 ## Çocuklar ve gizlilik hakları
 

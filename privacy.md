@@ -16,7 +16,7 @@ The free mobile app can show a banner from Google AdMob on the brew list. Google
 
 ## Purchases
 
-An optional one-time **Remove Ads** purchase disables banners. Apple or Google processes the payment and manages the purchase record under its own privacy policy. The app reads the purchase status from the store to apply and restore the upgrade. We do not receive payment card details. Use **Restore Purchases** in Settings with the same store account and platform.
+This version offers no in-app purchases. If a later version adds one, we will update this policy first.
 
 ## Children and privacy rights
 
